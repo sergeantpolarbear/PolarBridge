@@ -1,0 +1,25 @@
+# Your server name here
+server-name: EU-4
+
+# Relay base URL (PolarRelay). Use your local relay or a remote domain.
+relay-url: http://127.0.0.1:8369
+
+# Identity used for secure relay authentication. Generated if empty.
+sid: ""
+secret: ""
+
+# Relay polling and queue flush intervals (milliseconds).
+poll-interval-ms: 1000
+flush-interval-ms: 1000
+
+# If the server is a test server or not. If it is, put it as true, otherwise, you can ignore this, or simply just write false
+test-server: false
+
+# This is our ranking system, you simply just put their name, their rank and their level. The level is how much data they have. It ranges from 1-10 where 1 is average player and 10 is full control.
+ranks:
+  SargePolarBear:
+    prefix: '§cADMIN'
+    level: 10
+  svelsh:
+    prefix: '§bDEV'
+    level: 5

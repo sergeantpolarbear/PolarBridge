@@ -1,0 +1,8 @@
+/home/filip/Dokument/Kodning/PolarSystems/polarbridge/src/main/java/com/polarcraft/bridge/PolarBridge.java
+/home/filip/Dokument/Kodning/PolarSystems/polarbridge/src/main/java/com/polarcraft/bridge/RankManager.java
+/home/filip/Dokument/Kodning/PolarSystems/polarbridge/src/main/java/com/polarcraft/bridge/RelayClient.java
+/home/filip/Dokument/Kodning/PolarSystems/polarbridge/src/main/java/com/polarcraft/bridge/WebSocketManager.java
+/home/filip/Dokument/Kodning/PolarSystems/polarbridge/src/main/java/com/polarcraft/bridge/commands/ClearLocationsCommand.java
+/home/filip/Dokument/Kodning/PolarSystems/polarbridge/src/main/java/com/polarcraft/bridge/commands/GetLocationsCommand.java
+/home/filip/Dokument/Kodning/PolarSystems/polarbridge/src/main/java/com/polarcraft/bridge/commands/ModerationCommand.java
+/home/filip/Dokument/Kodning/PolarSystems/polarbridge/src/main/java/com/polarcraft/bridge/commands/SaveLocation.java

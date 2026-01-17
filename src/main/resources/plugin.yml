@@ -1,0 +1,60 @@
+name: PolarBridge
+version: 1.0
+main: com.polarcraft.bridge.PolarBridge
+api-version: 1.20
+author: PolarSystems
+description: Handles Minecraft ↔ Discord sync, moderation, and player tracking.
+website: https://polarsystems.dev
+fallback-prefix: polarbridge
+
+commands:
+  linkdiscord:
+    description: Link your Minecraft account with Discord
+    usage: /linkdiscord
+  warn:
+    description: Warn a player
+    usage: /warn <username> <reason>
+  kick:
+    description: Kick a player
+    usage: /kick <username> <reason>
+  ban:
+    description: Ban a player
+    usage: /ban <username> <reason>
+  savelocation:
+    description: Save a location
+    usage: /savelocation <name>
+  getlocations:
+    description: Get your saved locations
+    usage: /getlocations
+  clearlocations:
+    description: Clears all saved locations
+    usage: /clearlocations
+
+permissions:
+  polarbridge.*:
+    description: All permissions for PolarBridge
+    children:
+      polarbridge.link: true
+      polarbridge.warn: true
+      polarbridge.kick: true
+      polarbridge.ban: true
+      polarbridge.savelocation: true
+
+  polarbridge.link:
+    description: Allows linking a Discord account
+    default: true
+  polarbridge.warn:
+    description: Allows warning players
+    default: op
+  polarbridge.kick:
+    description: Allows kicking players
+    default: op
+  polarbridge.ban:
+    description: Allows banning players
+    default: op
+  polarbridge.savelocation:
+    description: Allows saving your location
+    default: true
+  polarbridge.clearlocations:
+    description: Clears all saved locations
+    default: true
